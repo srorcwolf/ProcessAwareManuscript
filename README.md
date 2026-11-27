@@ -8,6 +8,4 @@ The study presents a process-aware framework for synthetic ancient manuscript ge
 
 ## Code status
 
-The code is currently being organised for release. Source code and usage instructions will be added to this repository as they become ready.
-
-Repository: https://github.com/srorcwolf/ProcessAwareManuscript
+The code is currently being organised for release.
