@@ -1,17 +1,13 @@
-# Process-Aware Manuscript Synthesis and Evaluation
+# ProcessAwareManuscript
 
 This repository accompanies the manuscript:
 
-**Process-Aware Synthetic Data Generation and Multidimensional Evaluation for Ancient Manuscripts under Controllable Degradation**
+**Process-aware synthetic data generation and multidimensional evaluation for ancient manuscripts under controllable degradation**
 
-## Repository status
+The study presents a process-aware framework for synthetic ancient manuscript generation and multidimensional evaluation under controllable degradation.
 
-This repository is reserved for the public release associated with this study. The complete code and related materials will be released here upon publication of the manuscript.
+## Code status
 
-## Data availability
+The code is currently being organised for release. Source code and usage instructions will be added to this repository as they become ready.
 
-The degradation-aware manuscript dataset generated and analysed during the current study will be made publicly available through Zenodo upon publication, with the corresponding DOI provided at that time.
-
-## Code availability
-
-The code associated with this study will be made publicly available through this repository upon publication.
+Repository: https://github.com/srorcwolf/ProcessAwareManuscript
